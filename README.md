@@ -45,6 +45,13 @@ A **Open Source Store (OpenStore)** é uma loja centralizada de aplicativos **op
   <code>Rust</code> <code>Tauri 2.0</code> <code>Vite</code> <code>JavaScript</code> <code>GitHub API</code> <code>GitHub Pages</code> <code>SHA-256</code>
 </div>
 
+<div align="center">
+  <a href="https://github.com/marlonferreira1800-hue/open-source-store/blob/main/brag/brag-hq-1080p.mp4">
+    <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/assets/demo.gif" alt="Demonstração em vídeo do Open Source Store" width="100%" />
+  </a>
+  <p><sub>🎬 <b>Demonstração em vídeo 60fps (MP4):</b> <a href="https://github.com/marlonferreira1800-hue/open-source-store/blob/main/brag/brag-hq-1080p.mp4">1080p</a> · <a href="https://github.com/marlonferreira1800-hue/open-source-store/blob/main/brag/brag-hq-1440p.mp4">1440p</a> · <a href="https://github.com/marlonferreira1800-hue/open-source-store/blob/main/brag/brag-hq-vertical.mp4">Vertical 9:16</a> (clique no vídeo acima ou escolha a resolução)</sub></p>
+</div>
+
 <details>
   <summary>📸 Captura de tela do aplicativo desktop — catálogo com busca ao vivo via API do GitHub</summary>
   <br/>

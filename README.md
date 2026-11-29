@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="banner.jpg" alt="Marlon Ferreira - Artificial Intelligence, HealthTech & Big Data" width="100%" style="border-radius: 10px;" />
+  <a href="https://marlonferreira1800-hue.github.io/open-source-store-landing/">
+    <img src="./assets/open-source-store-banner.png" alt="Open Source Store (OpenStore) — Landing Page Oficial" width="100%" />
+  </a>
 </div>
 
 <div align="center">
@@ -25,12 +27,6 @@
 ---
 
 ### ⭐ Projeto em Destaque — Open Source Store (OpenStore)
-
-<div align="center">
-  <a href="https://marlonferreira1800-hue.github.io/open-source-store-landing/">
-    <img src="./assets/open-source-store-banner.png" alt="Open Source Store (OpenStore) — Landing Page Oficial" width="100%" />
-  </a>
-</div>
 
 A **Open Source Store (OpenStore)** é uma loja centralizada de aplicativos **open source** (app store alternativa): em vez de procurar repositório por repositório no GitHub, você **busca, instala e atualiza tudo de um só lugar**. O backend é **100% Rust com Tauri 2.0** e escolhe automaticamente o instalador certo para o seu sistema (Windows/Linux/macOS), faz o download com barra de progresso e verifica a integridade **SHA-256** — com [**landing page oficial**](https://marlonferreira1800-hue.github.io/open-source-store-landing/) e **versão web** direto no navegador (GitHub Pages), trazendo catálogo (+200 apps curados) e busca ao vivo pela API pública do GitHub.
 

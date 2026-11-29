@@ -24,21 +24,23 @@
 
 ---
 
-### ⭐ Projeto em Destaque — OpenStore (loja open source de apps)
+### ⭐ Projeto em Destaque — Open Source Store (OpenStore)
 
 <div align="center">
   <a href="https://github.com/marlonferreira1800-hue/open-source-store">
-    <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/01-catalogo-busca.png" alt="OpenStore — catálogo com busca ao vivo via API do GitHub" width="100%" style="border-radius: 10px;" />
+    <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/01-catalogo-busca.png" alt="Open Source Store (OpenStore) — catálogo com busca ao vivo via API do GitHub" width="100%" style="border-radius: 10px;" />
   </a>
 </div>
 
-A **OpenStore** é uma loja centralizada de aplicativos **open source** (app store alternativa): em vez de procurar repositório por repositório no GitHub, você **busca, instala e atualiza tudo de um só lugar**. O backend é **100% Rust com Tauri 2.0** e escolhe o instalador certo para o seu sistema (Windows/Linux/macOS), faz o download com barra de progresso e verifica a integridade **SHA-256** — e ainda tem **versão web** direto no navegador (GitHub Pages), com catálogo e busca ao vivo pela API pública do GitHub.
+A **Open Source Store (OpenStore)** é uma loja centralizada de aplicativos **open source** (app store alternativa): em vez de procurar repositório por repositório no GitHub, você **busca, instala e atualiza tudo de um só lugar**. O backend é **100% Rust com Tauri 2.0** e escolhe automaticamente o instalador certo para o seu sistema (Windows/Linux/macOS), faz o download com barra de progresso e verifica a integridade **SHA-256** — com [**landing page oficial**](https://marlonferreira1800-hue.github.io/open-source-store-landing/) e **versão web** direto no navegador (GitHub Pages), trazendo catálogo (+200 apps curados) e busca ao vivo pela API pública do GitHub.
 
 <div align="center">
 
+[![Landing Page](https://img.shields.io/badge/✨_Landing_Page-Site_Oficial-06B6D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://marlonferreira1800-hue.github.io/open-source-store-landing/)
 [![Repositório](https://img.shields.io/badge/💻_Repositório-open--source--store-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marlonferreira1800-hue/open-source-store)
-[![Versão Web](https://img.shields.io/badge/🌐_Abrir_na_Web-GitHub_Pages-00D2FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://marlonferreira1800-hue.github.io/open-source-store/)
+[![Web Demo](https://img.shields.io/badge/🌐_Abrir_na_Web-Web_Demo-00D2FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://marlonferreira1800-hue.github.io/open-source-store/)
 [![Instalador](https://img.shields.io/badge/⬇️_Download-Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marlonferreira1800-hue/open-source-store/releases/latest)
+[![Artigo Dev.to](https://img.shields.io/badge/📝_Artigo-Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/marlonferreira1800hue/i-built-an-open-source-app-store-on-top-of-github-releases-using-rust-and-tauri-20-1f1i)
 [![Licença](https://img.shields.io/badge/Licença-MIT-yellow?style=for-the-badge)](https://github.com/marlonferreira1800-hue/open-source-store/blob/main/LICENSE)
 
 </div>

@@ -27,8 +27,8 @@
 ### ⭐ Projeto em Destaque — Open Source Store (OpenStore)
 
 <div align="center">
-  <a href="https://github.com/marlonferreira1800-hue/open-source-store">
-    <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/01-catalogo-busca.png" alt="Open Source Store (OpenStore) — catálogo com busca ao vivo via API do GitHub" width="100%" style="border-radius: 10px;" />
+  <a href="https://marlonferreira1800-hue.github.io/open-source-store-landing/">
+    <img src="./assets/open-source-store-banner.png" alt="Open Source Store (OpenStore) — Landing Page Oficial" width="100%" />
   </a>
 </div>
 
@@ -48,6 +48,16 @@ A **Open Source Store (OpenStore)** é uma loja centralizada de aplicativos **op
 <div align="center">
   <code>Rust</code> <code>Tauri 2.0</code> <code>Vite</code> <code>JavaScript</code> <code>GitHub API</code> <code>GitHub Pages</code> <code>SHA-256</code>
 </div>
+
+<details>
+  <summary>📸 Captura de tela do aplicativo desktop — catálogo com busca ao vivo via API do GitHub</summary>
+  <br/>
+  <div align="center">
+    <a href="https://github.com/marlonferreira1800-hue/open-source-store">
+      <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/open-source-store/main/docs/screenshots/01-catalogo-busca.png" alt="Open Source Store (OpenStore) — catálogo com busca ao vivo via API do GitHub" width="100%" style="border-radius: 10px;" />
+    </a>
+  </div>
+</details>
 
 ---
 

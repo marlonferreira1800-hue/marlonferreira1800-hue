@@ -64,6 +64,44 @@
 
 ---
 
+### ⭐ Featured Project: OpenSkill Store (Open-Source Skill)
+
+**OpenSkill Store** is the 100% Rust open-source store for the **Top 150 security-audited AI Agent Skill repositories** on GitHub. Discover, audit, compare, and install `SKILL.md` packs for **Claude Code, Codex, Gemini, Cursor, Antigravity, and MCP**. The web storefront is **Rust compiled to WebAssembly**, the desktop client is **Tauri 2.0**, and every skill gets a **security score** from a 6-gate curation and supply-chain audit ([catalog audit](https://github.com/marlonferreira1800-hue/Open-source-Skill/blob/main/docs/CATALOG_AUDIT.md)).
+
+<div align="center">
+
+[![Landing Page](https://img.shields.io/badge/Landing_Page-Live_Site-06B6D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://marlonferreira1800-hue.github.io/Open-source-Skill/)
+[![Repository](https://img.shields.io/badge/Repository-Open--source--Skill-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marlonferreira1800-hue/Open-source-Skill)
+[![Web Store](https://img.shields.io/badge/Web_App-Top_150_Store-00D2FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://marlonferreira1800-hue.github.io/Open-source-Skill/store.html)
+[![Audit](https://img.shields.io/badge/Docs-Catalog_Audit-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marlonferreira1800-hue/Open-source-Skill/blob/main/docs/CATALOG_AUDIT.md)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://github.com/marlonferreira1800-hue/Open-source-Skill/blob/main/LICENSE)
+
+</div>
+
+<div align="center">
+  <code>Rust</code> <code>WebAssembly</code> <code>Tauri 2.0</code> <code>Agent Skills</code> <code>MCP</code> <code>Security Audit</code> <code>GitHub Pages</code>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://marlonferreira1800-hue.github.io/Open-source-Skill/store.html">
+    <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/Open-source-Skill/main/docs/media/demo.gif" alt="OpenSkill Store video demo" width="100%" />
+  </a>
+</div>
+
+<details>
+  <summary>📸 Web storefront: Top 150 skills with security tier filters</summary>
+  <br/>
+  <div align="center">
+    <a href="https://github.com/marlonferreira1800-hue/Open-source-Skill">
+      <img src="https://raw.githubusercontent.com/marlonferreira1800-hue/Open-source-Skill/main/docs/screenshots/03-store-top150.png" alt="OpenSkill Store Top 150 storefront" width="100%" style="border-radius: 10px;" />
+    </a>
+  </div>
+</details>
+
+---
+
 ### 👨‍💻 About Me
 
 I am a software engineer building AI systems for healthcare. I combine multi-agent orchestration, computer vision, and 3D web graphics to make clinical triage, medical education, and patient follow-up easier to access and use.
@@ -352,3 +390,4 @@ Feel free to explore the repositories or reach out.
 <sub>© Marlon Ferreira | AI, Computer Vision & Digital Health</sub>
 
 </div>
+

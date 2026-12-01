@@ -102,6 +102,20 @@
 
 ---
 
+### 🔓 Open source: ferramentas para a Reforma Tributária (CBS, IBS, IS)
+
+Cinco projetos open source (MIT) que usam as calculadoras abertas da Receita Federal. Projetos independentes, sem vínculo com a Receita Federal e sem valor de consultoria tributária. / Five open source (MIT) projects built on the open calculators from Brazil's Federal Revenue Service. Independent projects, not affiliated with the Receita Federal, not tax advice.
+
+| Projeto | Prévia | Links |
+|---|---|---|
+| **reforma-tributaria-mcp**: servidor MCP em Python para agentes de IA | [![prévia](assets/receita/7-tour-reforma-tributaria-mcp.gif)](https://marlonferreira1800-hue.github.io/reforma-tributaria-mcp/) | [Landing](https://marlonferreira1800-hue.github.io/reforma-tributaria-mcp/) · [Código](https://github.com/marlonferreira1800-hue/reforma-tributaria-mcp) |
+| **Copiloto Fiscal de IA e MCP** (10 ferramentas) | [![prévia](assets/receita/8-tour-rtc-copiloto-mcp.gif)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/) | [Landing](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/) · [Código](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp) |
+| **API Gateway, SDK Python/TypeScript e CLI** | [![prévia](assets/receita/9-tour-rtc-api-sdk.gif)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-api-sdk/) | [Landing](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-api-sdk/) · [Código](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-api-sdk) |
+| **Simulador Web** (Regime Geral vs Simples) | [![prévia](assets/receita/10-tour-rtc-simulador-web.gif)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-simulador-web/) | [Landing](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-simulador-web/) · [Código](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-simulador-web) |
+| **Auditor Fiscal em Lote** (XML, CSV, Excel, 2026-2033) | [![prévia](assets/receita/11-tour-rtc-auditor-lote.gif)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-auditor-lote/) | [Landing](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-auditor-lote/) · [Código](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-auditor-lote) |
+
+---
+
 ### 👨‍💻 About Me
 
 I am a software engineer building AI systems for healthcare. I combine multi-agent orchestration, computer vision, and 3D web graphics to make clinical triage, medical education, and patient follow-up easier to access and use.
@@ -390,4 +404,3 @@ Feel free to explore the repositories or reach out.
 <sub>© Marlon Ferreira | AI, Computer Vision & Digital Health</sub>
 
 </div>
-
